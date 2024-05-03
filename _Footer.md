@@ -1,0 +1,1 @@
+Wooocommerce + CDEK = :heart: • [Заключить договор](https://www.cdek.ru/ru/B2C-B2B-FORM/) • [Рассчитать стоимость отправления](https://www.cdek.ru/ru/)
